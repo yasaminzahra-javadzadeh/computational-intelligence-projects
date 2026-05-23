@@ -1,0 +1,61 @@
+{
+  "problem": {
+    "problem_type": "classification",
+    "subtype": "supervised",
+    "name": "TitanicLike",
+    "n_samples": 1000,
+    "n_features": 8,
+    "n_classes": 2
+  },
+  "llm_decision": {
+    "problem_type": "classification",
+    "selected_method": "MLP",
+    "reasoning": "Default choice for classification problems",
+    "parameters": {
+      "hidden_layers": [
+        64,
+        32
+      ],
+      "activation": "relu",
+      "learning_rate": 0.01,
+      "max_epochs": 100,
+      "batch_size": 32
+    },
+    "backup_method": "Perceptron",
+    "confidence": 0.9
+  },
+  "result": {
+    "method_used": "MLP",
+    "best_fitness": 0.985,
+    "best_solution": "{'model': 'MLP', 'hidden_layers': [64, 32]}",
+    "time": 0.44342684745788574,
+    "iterations": 100,
+    "metrics": {
+      "accuracy": 0.985,
+      "precision": 0.9801980198019802,
+      "recall": 0.99,
+      "f1": 0.9850746268656716,
+      "confusion_matrix": [
+        [
+          98,
+          2
+        ],
+        [
+          1,
+          99
+        ]
+      ],
+      "auc_roc": 0.9964
+    },
+    "convergence_history": []
+  },
+  "interpretation": "MLP achieved accuracy 0.9850.",
+  "recommendations": {
+    "try": [
+      {
+        "param": "hidden_layers",
+        "change": "e.g. [128,64,32]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "problem": {
+    "problem_type": "classification",
+    "subtype": "supervised",
+    "name": "TitanicLike",
+    "n_samples": 1000,
+    "n_features": 8,
+    "n_classes": 2
+  },
+  "method": "MLP",
+  "result": {
+    "method_used": "MLP",
+    "best_fitness": 0.99,
+    "best_solution": "{'model': 'MLP', 'hidden_layers': [64, 32]}",
+    "time": 1.1480162143707275,
+    "iterations": 300,
+    "metrics": {
+      "accuracy": 0.99,
+      "precision": 0.9803921568627451,
+      "recall": 1.0,
+      "f1": 0.9900990099009901,
+      "confusion_matrix": [
+        [
+          98,
+          2
+        ],
+        [
+          0,
+          100
+        ]
+      ],
+      "auc_roc": 0.9998
+    },
+    "convergence_history": []
+  }
+}

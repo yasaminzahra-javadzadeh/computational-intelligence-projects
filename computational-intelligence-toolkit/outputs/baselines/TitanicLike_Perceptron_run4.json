@@ -1,0 +1,35 @@
+{
+  "problem": {
+    "problem_type": "classification",
+    "subtype": "supervised",
+    "name": "TitanicLike",
+    "n_samples": 1000,
+    "n_features": 8,
+    "n_classes": 2
+  },
+  "method": "Perceptron",
+  "result": {
+    "method_used": "Perceptron",
+    "best_fitness": 0.98,
+    "best_solution": "{'model': 'Perceptron'}",
+    "time": 0.04801821708679199,
+    "iterations": 200,
+    "metrics": {
+      "accuracy": 0.98,
+      "precision": 0.9897959183673469,
+      "recall": 0.97,
+      "f1": 0.9797979797979798,
+      "confusion_matrix": [
+        [
+          99,
+          1
+        ],
+        [
+          3,
+          97
+        ]
+      ]
+    },
+    "convergence_history": []
+  }
+}
