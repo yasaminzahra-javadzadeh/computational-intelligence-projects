@@ -310,6 +310,15 @@ Through this project, I practiced:
 
 ---
 
+# Dataset
+
+MNIST dataset files are not included in this repository due to GitHub file size limitations.
+
+You can download the dataset from:
+https://www.kaggle.com/datasets/oddrationale/mnist-in-csv
+
+---
+
 # Author
 
 YasaminZahra Javadzadeh
