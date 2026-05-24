@@ -4,3 +4,5 @@ __pycache__/
 venv/
 .idea/
 .vscode/
+*.ipynb linguist-detectable=false
+*.py linguist-language=Python
